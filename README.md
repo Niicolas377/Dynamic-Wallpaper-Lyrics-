@@ -6,6 +6,8 @@ I made this app, which supports Canvas, animated cover art, and lyrics on the lo
 I don’t know anything about coding; everything was built using Antigravity.
 I don’t even know how to upload the repository to GitHub, so I’ve just provided the APK. You can check it for viruses, or you can simply take my word for it.
 
+CREDITS GOES TO BITCHORD DEVS TOO CUZ I USED THEIR WAY TO FETCH THE CANVAS AND ANIMATED ALBUM COVERS 
+
 [![Watch the video](https://img.youtube.com/vi/dg7riRmzWAM/hqdefault.jpg)](https://www.youtube.com/embed/dg7riRmzWAM)
 
 <img width="360" height="722" alt="image" src="https://github.com/user-attachments/assets/11e0272d-ebe2-4908-ac4c-5d7df2d2bce2" />
