@@ -1,4 +1,4 @@
-fiz esse aplicativo que suporta canvas, capas animadas e letras na tela de bloqueio.
+Fiz esse aplicativo que suporta canvas, capas animadas e letras na tela de bloqueio.
 Não entendo nada de código, tudo foi feito com o antigravity.
 Não sei nem subir o repositório pro github então deixei só o apk mesmo. Pode verificar se tem virus ou confiar na minha palavra 
 
